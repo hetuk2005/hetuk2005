@@ -63,10 +63,13 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=hetuk2005&color=e2383f&style=for-the-badge&label=VISITORS" alt="Profile views"/>
+**Rejections Are Part Of Our Life. Be Strong, Don't Become Weak.** 🪶
 
 <br/><br/>
 
-**Rejections Are Part Of Our Life. Be Strong, Don't Become Weak.** 🪶
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hetuk2005/hetuk2005/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hetuk2005/hetuk2005/output/github-contribution-grid-snake.svg" />
+  <img alt="github-contribution-grid-snake" src="https://raw.githubusercontent.com/hetuk2005/hetuk2005/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+</picture>
 </div>
