@@ -37,7 +37,6 @@
 <tr><td><a href="https://github.com/hetuk2005/Hetuk_Restaurant"><b>Hetuk Restaurant</b></a></td><td>Fine-dining restaurant showcase with curated menus &amp; dish filtering</td><td><code>HTML</code> <code>CSS</code> <code>JS</code></td><td align="center"><b>1</b></td></tr>
 <tr><td><a href="https://github.com/hetuk2005/Anime-Website"><b>Anime Website</b></a></td><td>Visual anime discovery hub built for exploring series &amp; characters</td><td><code>HTML</code> <code>CSS</code></td><td align="center"><b>1</b></td></tr>
 <tr><td><a href="https://github.com/hetuk2005/Hetuk-Chai-Point"><b>Hetuk Chai Point</b></a></td><td>Modern tea-house brand landing page and menu showcase</td><td><code>HTML</code> <code>CSS</code></td><td align="center"><b>1</b></td></tr>
-<tr><td><a href="https://github.com/hetuk2005/joineazy-round2"><b>Joineazy Assignment Hub</b></a></td><td>Role-based student &amp; professor portal with group workflows &amp; dark mode</td><td><code>TypeScript</code> <code>React</code> <code>Tailwind</code></td><td align="center">🚀</td></tr>
 </table>
 
 <div align="center">
@@ -68,6 +67,6 @@
 
 <br/><br/>
 
-**Code in silence. Ship like Uchiha.** 🪶
+**Rejections Are Part Of Our Life. Be Strong, Don't Become Weak.** 🪶
 
 </div>
